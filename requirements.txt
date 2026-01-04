@@ -1,0 +1,3 @@
+#client to connect to MySQL databases
+mysql-connector-python
+python-dotenv
